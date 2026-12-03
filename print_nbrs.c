@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   print_nbrs.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: toafonso <toafonso@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: toafonso <toafonso@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 11:46:34 by toafonso          #+#    #+#             */
-/*   Updated: 2026/12/03 11:46:45 by toafonso         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:29:52 by toafonso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,6 +54,6 @@ int	pf_putptr(void *p)
 {
 	if (!p)
 		return (pf_putstr("(nil)"));
-	return (pf_putstr("0x") + pf_putbase((unsigned long)p,
-			"0123456789abcdef", 16));
+	pf_putstr("0x");
+	return (2 + pf_putbase((unsigned long) p, "0123456789abcdef", 16));
 }
